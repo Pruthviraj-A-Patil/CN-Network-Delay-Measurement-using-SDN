@@ -1,0 +1,26 @@
+================================================
+     NETWORK DELAY MEASUREMENT DASHBOARD
+     SDN Project | Ryu + Mininet
+================================================
+
+-----------------------------------------------
+ TEST RESULTS
+-----------------------------------------------
+Connectivity Test (pingall): ✔ PASS (0% packet loss)
+Same Switch Delay (h1→h3):  ✔ LOW (0.412 ms) — Expected < 5ms
+Multi-Hop Delay  (h1→h2):   ✔ NORMAL (1.823 ms) — Expected < 50ms
+Delay Injection Test      :  ✔ SUCCESS (141.255 ms) — Delay injection confirmed
+Packet Loss Injection     :  ✔ SUCCESS (30% loss detected)
+
+-----------------------------------------------
+ FINAL STATUS
+-----------------------------------------------
+Tests Passed : 5/5
+
+ ALL TEST CASES PASSED ✔
+
+===============================================
+Note: Results may vary based on system load.
+      Controller: Ryu 4.34 | Mininet 2.3.x
+      Python: 3.8 | Eventlet: 0.30.2
+===============================================
